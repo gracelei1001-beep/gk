@@ -121,6 +121,10 @@ Starter tracks that are always useful: a reusable CI action for `gk check`,
 sanitizer docs and examples, a Rust/C++ C ABI sample under `examples/`, and
 pre-commit hook support.
 
+### Pre-commit hook
+
+The repository ships `.pre-commit-hooks.yaml` with a `gk-check` hook. Add the repository to your project's `.pre-commit-config.yaml` and run `pre-commit try-repo . gk-check --all-files` when testing a local checkout. The hook requires Python 3.10 or newer in its environment.
+
 ## Reporting bugs and security issues
 
 Use the templates in `.github/ISSUE_TEMPLATE/`. Include your `gk --version`,
