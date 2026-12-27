@@ -1,0 +1,7 @@
+- id: gk-check
+  name: gk static taint & capability check
+  entry: gk check
+  language: python
+  files: \.gk$
+  pass_filenames: true
+  require_serial: true
