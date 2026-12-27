@@ -88,6 +88,20 @@ Run tests:
 python3 -m unittest discover -s tests -v
 ```
 
+## Using gk as a pre-commit hook
+
+The repository includes a pre-commit hook definition that runs `gk check` for every `.gk` file. Add the repository to your project's `.pre-commit-config.yaml`:
+
+```yaml
+repos:
+  - repo: https://github.com/kukrejaagirish/gk
+    rev: main
+    hooks:
+      - id: gk-check
+```
+
+The hook uses the `gk check` entry point and requires Python 3.10 or newer in the hook environment. Verify a local checkout with `pre-commit try-repo . gk-check --all-files`.
+
 ## Example: Catch bugs before execution
 
 ```gk
